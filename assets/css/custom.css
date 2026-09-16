@@ -1,0 +1,25 @@
+.hextra-navbar-logo {
+  pointer-events: none;
+  cursor: default;
+}
+
+nav a[href="/"] {
+  pointer-events: none;
+  cursor: default;
+}
+
+.doc-image {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: none;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  margin-left: 0;
+}
+
+.doc-image-border {
+  border: 1px solid #595959 !important;
+  border-radius: 0px !important;
+}
