@@ -1,5 +1,5 @@
 ---
-title: Como alterar o local da estrutura de pastas do BRADESCO STCP OFTP Client
+title: Alterar o local da estrutura de pastas do BRADESCO STCP OFTP Client
 
 sidebar:
   exclude: true
@@ -11,18 +11,25 @@ breadcrumbs: false
 cascade:
   type: default
 ---
-
 ## Visão geral
 
 Este procedimento mostra como configurar o **BRADESCO STCP OFTP Client** para utilizar uma pasta diferente ou um compartilhamento de rede como novo local da estrutura de pastas utilizada no envio e recebimento de arquivos.
 
 ## Diretório de Dados
 
-O **BRADESCO STCP OFTP Client** utiliza um **Diretório de Dados** para armazenar a estrutura de pastas dos perfis configurados no software.
+O **BRADESCO STCP OFTP Client** utiliza um **Diretório de Dados** para armazenar a estrutura de pastas utilizada no envio e recebimento de arquivos.
 
 Por padrão, esse diretório é criado dentro da pasta em que o **BRADESCO STCP OFTP Client** foi instalado.
 
 Exemplo:
+
+Se o software for instalado em:
+
+```text
+C:\STCPCLT_BRADESCO\
+```
+
+O **Diretório de Dados** padrão será:
 
 ```text
 C:\STCPCLT_BRADESCO\DADOS
@@ -61,7 +68,7 @@ As principais pastas utilizadas nas transferências são:
 Siga as etapas abaixo para configurar um novo local para a estrutura de pastas do **BRADESCO STCP OFTP Client**.
 
 {{< callout type="important" >}}
-Dependendo das políticas de segurança do ambiente, pode ser necessário utilizar a opção Executar como administrador para abrir o configurador e salvar as alterações corretamente.
+Dependendo das políticas de segurança do ambiente, pode ser necessário utilizar a opção **Executar como administrador** para abrir o configurador e salvar as alterações corretamente.
 {{< /callout >}}
 
 ### 1. Acessar o configurador
