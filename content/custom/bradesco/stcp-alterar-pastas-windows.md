@@ -72,7 +72,7 @@ No computador em que o **BRADESCO STCP OFTP Client** está instalado:
 2. Na lista de aplicativos, selecione **BRADESCO STCP OFTP Client**.
 3. Selecione **BRADESCO STCP OFTP Client Config**.
 
-<img src="../images/img001.png" alt="Configurador STCP" class="doc-image">
+<img src="../images/img001.PNG" alt="Configurador STCP" class="doc-image">
 
 {{< callout type="info" >}}
   O atalho para o **BRADESCO STCP OFTP Client Config** também está disponível na pasta **Program**, localizada no diretório de instalação da aplicação.
@@ -85,7 +85,7 @@ Na guia **Geral**:
 
 1. Localize o campo **Diretório de dados**.
 
-<img src="../images/img002.png" alt="Configurador STCP" class="doc-image">
+<img src="../images/img002.PNG" alt="Configurador STCP" class="doc-image">
 
 2. Informe o novo local que será utilizado pelo **BRADESCO STCP OFTP Client**.
 
@@ -103,7 +103,7 @@ Ou um compartilhamento de rede:
 
 3. Selecione **OK** para salvar a configuração.
 
-<img src="../images/img003.png" alt="Configurador STCP" class="doc-image">
+<img src="../images/img003.PNG" alt="Configurador STCP" class="doc-image">
 
 ### 3. Mover a estrutura do perfil
 
@@ -112,11 +112,11 @@ Após configurar o novo **Diretório de Dados**:
 1. Abra o **Explorador de Arquivos do Windows**.
 2. Acesse a pasta **DADOS** localizada no diretório de instalação padrão do **BRADESCO STCP OFTP Client**.
 
-<img src="../images/img004.png" alt="Configurador STCP" class="doc-image doc-image-border">
+<img src="../images/img004.PNG" alt="Configurador STCP" class="doc-image doc-image-border">
 
 3. Copie a pasta `O0055BRADESCO` para o novo **Diretório de Dados** configurado no passo anterior.
 
-<img src="../images/img005.png" alt="Configurador STCP" class="doc-image doc-image-border">
+<img src="../images/img005.PNG" alt="Configurador STCP" class="doc-image doc-image-border">
 
 {{< callout type="important" >}}
 **Permissões de acesso:** ao utilizar um compartilhamento de rede, confirme que o usuário responsável pela execução do BRADESCO STCP OFTP Client possui permissão para acessar, ler e gravar no novo local.
