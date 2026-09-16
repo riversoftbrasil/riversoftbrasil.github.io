@@ -1,12 +1,13 @@
 ---
 title: Alterar o local da estrutura de pastas do BRADESCO STCP Gemini Client
 sidebar:
-exclude: true
+    exclude: true
 toc: false
 excludeSearch: true
 breadcrumbs: false
 cascade:
-type: default
+    type: default
+hideHamburger: true
 ---
 ## Visão geral
 

@@ -1,15 +1,13 @@
 ---
 title: Alterar o local da estrutura de pastas do BRADESCO STCP OFTP Client
-
 sidebar:
   exclude: true
-
 toc: false
 excludeSearch: true
 breadcrumbs: false
-
 cascade:
   type: default
+hideHamburger: true
 ---
 ## Visão geral
 
