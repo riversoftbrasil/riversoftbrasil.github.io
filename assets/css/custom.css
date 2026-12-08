@@ -23,3 +23,16 @@ nav a[href="/"] {
   border: 1px solid #595959 !important;
   border-radius: 0px !important;
 }
+
+.doc-subtitle {
+    font-size: 1.5rem;
+    font-weight: 400;
+    line-height: 1.4;
+    color: #6b7280;
+    margin-top: -0.5rem;
+    margin-bottom: 2rem;
+}
+
+.dark .doc-subtitle {
+    color: #9ca3af;
+}

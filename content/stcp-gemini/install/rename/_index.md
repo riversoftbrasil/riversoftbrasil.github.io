@@ -4,7 +4,7 @@ title: "STCP Gemini Rename"
 #   exclude: true
 cascade:
   type: docs
-weight: 35
+weight: 36
 next: /stcp-gemini/install/rename/install/
 prev: /stcp-gemini/install/server/execute/
 ---
